@@ -5,6 +5,7 @@ This repository hosts the public macOS release artifacts for the private `bike-s
 Expected release assets:
 
 - `latent-space-mac-arm64.zip`
-- `latent-space-mac-x64.zip`
 
 These artifacts are consumed by the public Homebrew tap in `bike-shed-io/homebrew-latent-space`.
+
+The initial release path is Apple Silicon only. Intel support can be added later if needed.
